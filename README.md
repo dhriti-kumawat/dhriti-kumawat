@@ -8,7 +8,7 @@ Building [Splitcraft](https://github.com/dhriti-kumawat/splitcraft), an A/B test
 
 ### Recent work
 <!-- recent_work starts -->
-* [splitcraft](https://github.com/dhriti-kumawat/splitcraft) - 2026-10-17
+* [splitcraft](https://github.com/dhriti-kumawat/splitcraft) - 2026-11-25
 * [Haulbook (private)](https://haulbook.vercel.app/)
 <!-- recent_work ends -->
 
